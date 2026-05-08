@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Nest</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+</head>
+<body class="bg-info bg-opacity-50 ">
+    <nav class="navbar navbar-expand-lg bg-info bg-opacity-100 rounded white sticky-top">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+      <a class="navbar-brand" href="#">Event Nest</a>
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        
+        <li class="nav-item active">
+          <a class="nav-link" href="#">Events</a>
+        </li>
+        <li class="nav-item active">
+          <a class="nav-link" href="#">Catring</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Gallery</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact us</a>
+        </li>
+        
+      </ul>
+      <form class="d-flex" role="search">
+        
+        <button class="btn btn-warning  m-1" type="submit">Login</button>
+        <button class="btn btn-warning  m-1" type="submit">Signup</button>
+      </form>
+
+      
+        
+      </div>
+    </div>
+    
+  </div>
+</nav>
+
+
+   
+<div class="container bg-primary bg-opacity-50 text-center border border-dark p-5 mt-5 rounded shadow">
+    <h1>Registration form</h1>
+    <form>
+     <div class="mb-3 ">
+  <label for="name" class="form-label">Name</label>
+  <input type="number" class="form-control shadow" id="name" placeholder="Enter your Name">
+</div>
+  <div class="mb-3 ">
+  <label for="number" class="form-label">Number</label>
+  <input type="number" class="form-control shadow" id="number" placeholder="Enter your number">
+</div>
+ <div class="mb-3 ">
+  <label for="email" class="form-label">email</label>
+  <input type="number" class="form-control shadow" id="number" placeholder="Enter Your Email">
+</div>
+  <label for="eventSelect" class="form-label">Select an Event</label>
+<select class="form-select" id="eventSelect" aria-label="Default select example">
+  <option selected disabled>Choose an event...</option>
+  <option value="1">Music Festival</option>
+  <option value="2">Tech Conference</option>
+  <option value="3">Art Gallery Opening</option>
+</select>
+
+  <div class="mb-3 ">
+  <label for="password" class="form-label">Password</label>
+  <input type="password" class="form-control shadow" id="number" placeholder="Enter the password">
+</div>
+  <div class="form-check">
+  <input class="form-check-input" type="checkbox" value="" id="flexCheckDefault" required>
+  <label class="form-check-label" for="flexCheckDefault">
+    I agree to the <a href="/terms">terms and conditions</a>
+  </label>
+  <div class="invalid-feedback">
+    You must agree before submitting.
+  </div>
+</div>
+
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="submit" class="btn btn-warning">Submit</button>
+  <button type="reset" class="btn btn-warning">reset</button>
+</form>
+</div>
+
+
+<div class="container-fluid  text-center align-">
+    <h2 class="mt-5">Table Data </h2>
+    <table class="table  table-dark table-hover mt-5 table-striped border rounded  ">
+  <thead>
+    <tr>
+      <th scope="col">#</th>
+      <th scope="col">Name</th>
+      <th scope="col">Event</th>
+      <th scope="col">Ticket Type</th>
+      <th scope="col">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">1</th>
+      <td>Mark</td>
+      <td>Marriage</td>
+      <td>Premium ticket</td>
+      <td>Accepted</td>
+    </tr>
+    <tr>
+      <th scope="row">2</th>
+      <td>Jones</td>
+      <td>Reception</td>
+      <td>Golden ticket</td>
+      <td>Accepted</td>
+    </tr>
+    <tr>
+      <th scope="row">3</th>
+      <td>Emma Jackson</td>
+      <td>Gettogether</td>
+      <td>Premium ticket</td>
+      <td>Pending</td>
+    </tr>
+    <tr>
+      <th scope="row">4</th>
+      <td>Carl dennis</td>
+      <td>bachelors Party</td>
+      <td>Premium ticket</td>
+      <td>Accepted</td>
+    </tr>
+    <tr>
+      <th scope="row">1</th>
+      <td>James json</td>
+      <td>Marriage</td>
+      <td>Premium ticket</td>
+      <td>pending</td>
+    </tr>
+  </tbody>
+</table>
+    
+</div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
